@@ -1,0 +1,115 @@
+{
+  "status": "success",
+  "final_bulgarity_score": 84.8,
+  "execution_time_sec": 14.04,
+  "dimension_breakdown": {
+    "grammar": {
+      "score": 95,
+      "issues": [
+        {
+          "sentence": "Ако преди само няколко десетилетия интернетът беше просто експериментален проект или луксозна новост, днес то е глобалната мрежа, която свързва милиарди хора.",
+          "error": "The verb 'беше' is in the imperfective past tense, but it should be 'беше' in the perfective past tense because it describes a completed action.",
+          "severity": "low"
+        },
+        {
+          "sentence": "Изкуственият интелект и автоматизацията пък оптимизират редица процеси в индустрията и медицината, помагайки ни да решаваме комплексни проблеми и да подобряваме качеството си на живот.",
+          "error": "The conjunction 'пък' is not necessary in this sentence and can be omitted for better clarity.",
+          "severity": "low"
+        },
+        {
+          "sentence": "Алгоритмите в социалните мрежи понякога създават така наречените «ехостай», където виждаме самогледни точки, изходни на нашите собствени, което допълнително поляризира общественото мнение и затруднява критичното мислене.",
+          "error": "The phrase 'изходни на нашите собствени' is incorrect and should be 'изходни от нашите собствени' for grammatical correctness.",
+          "severity": "medium"
+        },
+        {
+          "sentence": "Въпросът за кибер",
+          "error": "The sentence is incomplete and should be rewritten for grammatical correctness.",
+          "severity": "high"
+        }
+      ],
+      "mode": "cloud_llama_grammar"
+    },
+    "vocabulary": {
+      "score": 85,
+      "flagged": [
+        {
+          "phrase": "дигитален свят",
+          "reason": "The phrase 'дигитален свят' is a calque from English 'digital world', which is not a common Bulgarian expression. A more natural alternative would be 'святът на цифровите технологии' or simply 'цифровият свят'.",
+          "suggestion": "святът на цифровите технологии"
+        },
+        {
+          "phrase": "глобалната мрежа",
+          "reason": "The phrase 'глобалната мрежа' is a direct translation from English 'global network', which sounds unnatural in Bulgarian. A more common expression would be 'световната мрежа' or simply 'мрежата'.",
+          "suggestion": "световната мрежа"
+        },
+        {
+          "phrase": "адаптивност",
+          "reason": "The word 'адаптивност' is a loanword from English 'adaptability', which is not a common Bulgarian term. A more natural alternative would be 'приспособимост' or 'адаптираност'.",
+          "suggestion": "приспособимост"
+        },
+        {
+          "phrase": "демократизираха знанието",
+          "reason": "The phrase 'демократизираха знанието' is a calque from English 'democratized knowledge', which is not a common Bulgarian expression. A more natural alternative would be 'използвате знанието' or 'предоставиха достъп до знанието'.",
+          "suggestion": "използвате знанието"
+        },
+        {
+          "phrase": "свърхсвързано общество",
+          "reason": "The phrase 'свърхсвързано общество' is a direct translation from English 'hyper-connected society', which sounds unnatural in Bulgarian. A more common expression would be 'общество на висока степен на свързаност' or simply 'свързано общество'.",
+          "suggestion": "общество на висока степен на свързаност"
+        },
+        {
+          "phrase": "ехостай",
+          "reason": "The word 'ехостай' is a loanword from English 'echo chamber', which is not a common Bulgarian term. A more natural alternative would be 'сфера на отражение' or 'сфера на отблясък'.",
+          "suggestion": "сфера на отражение"
+        }
+      ],
+      "machine_translated": false,
+      "mode": "cloud_llama_vocabulary"
+    },
+    "fluency": {
+      "score": 85,
+      "perplexity_proxy": 30.5,
+      "feedback": "The text exhibits a good balance of complex sentences and varied vocabulary, but some transitions between ideas could be smoother.",
+      "mode": "cloud_llama_fluency"
+    },
+    "spelling": {
+      "score": 57,
+      "total_words": 349,
+      "misspelled_count": 150,
+      "misspelled": [
+        "затруднява",
+        "строги",
+        "използваме",
+        "развиващия",
+        "дълбоко",
+        "критичното",
+        "обмепим",
+        "дигитална",
+        "носи",
+        "работим",
+        "невероятни",
+        "оптимизират",
+        "рискове",
+        "решаваме",
+        "фундаментално",
+        "социални",
+        "поляризира",
+        "медицината",
+        "увеличаването",
+        "сами"
+      ],
+      "mode": "pyspellchecker_compiled_dict"
+    },
+    "register": {
+      "score": 95,
+      "dominant_register": "formal",
+      "inconsistencies": [
+        {
+          "sentence": "Алгоритмите в социалните мрежи понякога създават така наречените «ехостай», където виждаме самогледни точки, изходни на нашите собствени, което допълнително поляризира общественото мнение и затруднява критичното мислене.",
+          "issue": "The sentence shifts to a more casual tone with the use of colloquial phrase 'ехостай' and lowercase 'виждаме', which is not typical in formal Bulgarian writing."
+        }
+      ],
+      "mode": "cloud_llama_register"
+    }
+  }
+}

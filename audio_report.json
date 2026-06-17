@@ -1,0 +1,5 @@
+{
+  "text": "",
+  "error": "GROQ_API_KEY is missing. Please add it to your .env file.",
+  "mode": "groq_whisper_error"
+}
